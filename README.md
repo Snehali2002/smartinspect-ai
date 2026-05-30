@@ -86,13 +86,3 @@ Use `sample_data/inspection_sample.csv` to test. It contains 15 inspection recor
 | PDF | fpdf2 |
 | Data | pandas, numpy |
 
----
-
-## 📌 Resume Points This Covers
-
-- RAG pipeline with embeddings and vector database (ChromaDB)
-- LangGraph workflow orchestration
-- Prompt engineering for defect detection and root cause analysis
-- Streamlit frontend for non-technical users
-- Automated PDF report generation
-- Scalable batch processing design
